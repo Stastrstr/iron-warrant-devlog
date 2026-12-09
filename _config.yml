@@ -1,10 +1,10 @@
-title: Hexmarch devlog
+title: Iron Warrant devlog
 description: >-
-  Devlog of Hexmarch (code name), a tactical real-time strategy game about
+  Devlog of Iron Warrant, a tactical real-time strategy game about
   regiments: formations, flanks, morale, missile troops and magic.
   One developer, AI tools, built in the open.
 url: "https://stastrstr.github.io"
-baseurl: "/hexmarch-devlog"
+baseurl: "/iron-warrant-devlog"
 theme: minima
 permalink: /:year/:month/:day/:title/
 plugins:
@@ -15,7 +15,7 @@ exclude:
 # Comments through giscus (GitHub Discussions, category Announcements:
 # only giscus and the maintainer open threads, readers reply in them).
 giscus:
-  repo: Stastrstr/hexmarch-devlog
+  repo: Stastrstr/iron-warrant-devlog
   repo_id: "R_kgDOWNAVRg"
   category: Announcements
   category_id: "DIC_kwDOWNAVRs4DND3N"
