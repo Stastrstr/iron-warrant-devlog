@@ -1,0 +1,21 @@
+title: Hexmarch devlog
+description: >-
+  Devlog of Hexmarch (code name), a tactical real-time strategy game about
+  regiments: formations, flanks, morale, missile troops and magic.
+  One developer, AI tools, built in the open.
+url: "https://stastrstr.github.io"
+baseurl: "/hexmarch-devlog"
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+
+# Comments through giscus (GitHub Discussions). Shown once repo_id and
+# category_id are filled in, after the giscus app is installed on the repo.
+giscus:
+  repo: Stastrstr/hexmarch-devlog
+  repo_id: ""
+  category: Announcements
+  category_id: ""
