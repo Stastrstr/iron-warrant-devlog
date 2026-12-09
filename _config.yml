@@ -12,10 +12,10 @@ plugins:
 exclude:
   - README.md
 
-# Comments through giscus (GitHub Discussions). Shown once repo_id and
-# category_id are filled in, after the giscus app is installed on the repo.
+# Comments through giscus (GitHub Discussions, category Announcements:
+# only giscus and the maintainer open threads, readers reply in them).
 giscus:
   repo: Stastrstr/hexmarch-devlog
-  repo_id: ""
+  repo_id: "R_kgDOWNAVRg"
   category: Announcements
-  category_id: ""
+  category_id: "DIC_kwDOWNAVRs4DND3N"
