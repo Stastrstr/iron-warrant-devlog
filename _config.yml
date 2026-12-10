@@ -7,6 +7,8 @@ url: "https://stastrstr.github.io"
 baseurl: "/iron-warrant-devlog"
 theme: minima
 permalink: /:year/:month/:day/:title/
+# Publish a post dated today even while UTC is still on yesterday.
+future: true
 plugins:
   - jekyll-feed
 exclude:
