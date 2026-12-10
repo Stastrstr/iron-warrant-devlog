@@ -103,6 +103,11 @@ goes through them.
 If you've built an animation pipeline, used Cascadeur, or turned video
 into motion, I'd like to hear what worked for you. Comments are below.
 
+So, is it AI slop? Honestly, right now it still looks like it ;) But most
+of the work is under the hood and hard to see in a video: the simulation
+core, the plans for random map generation, and more. This is only the
+first step.
+
 The next few posts go back over how the game got here: the balance, the
 performance, the choice of tools.
 
