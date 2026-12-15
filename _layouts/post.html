@@ -1,6 +1,11 @@
 ---
 layout: default
 ---
+{%- assign total = site.posts | size -%}
+{%- assign num = 0 -%}
+{%- for p in site.posts reversed -%}
+  {%- if p.url == page.url -%}{%- assign num = forloop.index -%}{%- endif -%}
+{%- endfor -%}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
@@ -8,11 +13,28 @@ layout: default
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
         {{ page.date | date: "%b %-d, %Y" }}
       </time>
+      · Post {{ num }} of {{ total }} · <a href="{{ '/' | relative_url }}">All posts</a>
     </p>
   </header>
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
+  {%- if page.previous or page.next %}
+  <nav class="post-nav" style="display:flex;justify-content:space-between;gap:2em;margin:2em 0 1.5em;padding-top:1em;border-top:1px solid #e8e8e8;font-size:0.9em;line-height:1.4">
+    <div style="flex:1">
+      {%- if page.previous %}
+      <span style="color:#828282">← Previous</span><br>
+      <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | remove_first: "Iron Warrant, " | escape }}</a>
+      {%- endif %}
+    </div>
+    <div style="flex:1;text-align:right">
+      {%- if page.next %}
+      <span style="color:#828282">Next →</span><br>
+      <a href="{{ page.next.url | relative_url }}">{{ page.next.title | remove_first: "Iron Warrant, " | escape }}</a>
+      {%- endif %}
+    </div>
+  </nav>
+  {%- endif %}
   {% include giscus.html %}
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
