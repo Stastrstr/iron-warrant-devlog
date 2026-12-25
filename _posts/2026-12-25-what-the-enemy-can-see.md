@@ -26,7 +26,7 @@ counts only the regiments it sees or remembers, so a hidden one makes your
 army look weaker than it is.
 
 All of this is computed in the core, outside Unity
-([post 2]({% post_url 2026-12-12-the-battle-doesnt-know-unity-exists %})).
+([post 2]({{ site.baseurl }}{% post_url 2026-12-12-the-battle-doesnt-know-unity-exists %})).
 Hiding the models on screen would have been cheaper, but then the AI would
 know more than you do, and a replay or a battle in the console wouldn't match
 the game.
@@ -53,7 +53,7 @@ is, and marches there when it sees nobody.
 Should an enemy that has lost you go looking, or is it more fun when it
 forgets? Comments are below.
 
-Previous part: [how the enemy picks a move]({% post_url 2026-12-21-how-the-enemy-picks-a-move %}).
+Previous part: [how the enemy picks a move]({{ site.baseurl }}{% post_url 2026-12-21-how-the-enemy-picks-a-move %}).
 
 Follow along on X ([@ironwarrantgame](https://x.com/ironwarrantgame)) or on
 LinkedIn ([Iron Warrant](https://www.linkedin.com/company/iron-warrant)).

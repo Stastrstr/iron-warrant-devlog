@@ -43,7 +43,7 @@ a regiment that only ever has one order. A local language model needs
 seconds per decision, and we make several a second. Reinforcement learning
 needs millions of matches and has to start over after every balance change.
 Unity's tools can't run in our core, which works without Unity
-([post 2]({% post_url 2026-12-12-the-battle-doesnt-know-unity-exists %})).
+([post 2]({{ site.baseurl }}{% post_url 2026-12-12-the-battle-doesnt-know-unity-exists %})).
 
 Against the old AI, which simply attacks the nearest enemy, it wins about
 59% of 600 seeded battles across six line-ups, playing each side in turn.
@@ -59,9 +59,9 @@ AI is allowed to see.
 How would you get an AI to attack an army that holds its ground? Comments
 are below.
 
-Next part: [what the enemy can see]({% post_url 2026-12-25-what-the-enemy-can-see %}).
+Next part: [what the enemy can see]({{ site.baseurl }}{% post_url 2026-12-25-what-the-enemy-can-see %}).
 
-Previous post: [how long a fight should last]({% post_url 2026-12-18-how-long-a-fight-should-last %}).
+Previous post: [how long a fight should last]({{ site.baseurl }}{% post_url 2026-12-18-how-long-a-fight-should-last %}).
 
 Follow along on X ([@ironwarrantgame](https://x.com/ironwarrantgame)) or on
 LinkedIn ([Iron Warrant](https://www.linkedin.com/company/iron-warrant)).
