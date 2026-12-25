@@ -59,6 +59,8 @@ AI is allowed to see.
 How would you get an AI to attack an army that holds its ground? Comments
 are below.
 
+Next part: [what the enemy can see]({% post_url 2026-12-25-what-the-enemy-can-see %}).
+
 Previous post: [how long a fight should last]({% post_url 2026-12-18-how-long-a-fight-should-last %}).
 
 Follow along on X ([@ironwarrantgame](https://x.com/ironwarrantgame)) or on
