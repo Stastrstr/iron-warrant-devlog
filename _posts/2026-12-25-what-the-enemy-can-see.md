@@ -55,5 +55,7 @@ forgets? Comments are below.
 
 Previous part: [how the enemy picks a move]({{ site.baseurl }}{% post_url 2026-12-21-how-the-enemy-picks-a-move %}).
 
+Next part: [how a regiment finds its way]({{ site.baseurl }}{% post_url 2026-12-27-how-a-regiment-finds-its-way %}).
+
 Follow along on X ([@ironwarrantgame](https://x.com/ironwarrantgame)) or on
 LinkedIn ([Iron Warrant](https://www.linkedin.com/company/iron-warrant)).
